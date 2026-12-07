@@ -6,7 +6,7 @@ topology, stability, task performance, and generalisation) through 19 metrics
 computed from each KG's released files and task-specific reference data. This
 repository is the code behind the paper *Knowledge graph choice is a design 
 decision: multidimensional evaluation of biomedical knowledge graphs with 
-BioKGSuite* (Molins, Holmes, Orfanoudaki, Ktena, and González, 2026).
+BioKGSuite* (Molins, Ktena, González, Orfanoudaki, and Holmes, 2026).
 
 ## Layout
 
@@ -114,7 +114,7 @@ release (`CITATION.cff`):
 
 ```bibtex
 @software{biokgsuite2026,
-  author  = {Molins, Emily and Holmes, Chris and Orfanoudaki, Agni and Ktena, Ira and Gonz{\'a}lez, Javier},
+  author  = {Molins, Emily and Ktena, Ira and Gonz{\'a}lez, Javier and Orfanoudaki, Agni and Holmes, Chris},
   title   = {BioKGSuite: a multidimensional evaluation framework for biomedical knowledge graphs},
   version = {1.0.2},
   year    = {2026},
